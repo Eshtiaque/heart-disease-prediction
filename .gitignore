@@ -14,7 +14,3 @@ __pycache__/
 # IDEs (VS Code specific files)
 .vscode/
 
-# Joblib Model Files
-# Although we want to push the model/ folder, this line prevents any .joblib file 
-# that might accidentally be saved in the root or outside the model folder.
-*.joblib
