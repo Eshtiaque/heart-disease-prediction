@@ -151,6 +151,4 @@ JSON
 }
 Response (JSON): {"heart_disease": true/false}
 
-Live_Deployment_URL :
-
-https://your-render-app-name.onrender.com
+Live_Deployment_URL : https://heart-disease-prediction-298v.onrender.com
